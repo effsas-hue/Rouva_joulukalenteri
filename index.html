@@ -98,17 +98,19 @@ function openDoor(d) {
   document.getElementById("modal-body").innerHTML = "<p>" + d.content + "</p><div class=\"media\" id=\"media-" + d.day + "\"></div>";
   document.getElementById("modal").style.display = "flex";
   loadMedia(d.day);
-}
 function loadMedia(day) {
   const container = document.getElementById("media-" + day);
   const base = "luukku" + day;
-  const audio = new Audio(base + ".mp3");
-  audio.oncanplay = function() { container.innerHTML += "<audio controls src=\"" + base + ".mp3\"></audio>"; };
-  const video = document.createElement("video");
-  video.src = base + ".mp4";
-  video.oncanplay = function() { video.controls = true; video.style.width = "100%"; container.appendChild(video); };
+
+  // Audio – lisätään aina (iOS Safari ei luota oncanplayyn)
+  container.innerHTML += '<audio controls src="' + base + '.mp3" style="width:100%; margin:0.6rem 0;"></audio>';
+
+  // Video – lisätään aina, playsinline auttaa iPhonessa
+  container.innerHTML += '<video controls src="' + base + '.mp4" style="width:100%; margin:0.6rem 0;" playsinline></video>';
+
+  // PDF – vain jos tiedosto on olemassa
   fetch(base + ".pdf", { method: "HEAD" }).then(function(r) {
-    if (r.ok) container.innerHTML += "<br><a class=\"pdf-link\" href=\"" + base + ".pdf\" target=\"_blank\">Avaa PDF</a>";
+    if (r.ok) container.innerHTML += '<br><a class="pdf-link" href="' + base + '.pdf" target="_blank">Avaa PDF</a>';
   }).catch(function() {});
 }
 function closeModal() { document.getElementById("modal").style.display = "none"; }
