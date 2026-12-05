@@ -23,6 +23,7 @@ h1 { font-family: 'Playfair Display', serif; font-size: 2.8em; color: #f0d878; t
 .modal h2 { font-family: 'Playfair Display', serif; color: #f0d878; margin-bottom: 12px; }
 .close { float: right; font-size: 2.2em; cursor: pointer; color: #f0d878; }
 .media { margin: 16px 0; }
+.media img { width: 100%; border-radius: 8px; margin-bottom: 14px; display: block; }
 audio, video { width: 100%; border-radius: 8px; margin-top: 10px; }
 .pdf-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #8b0000; color: #fff; text-decoration: none; border-radius: 6px; }
 footer { text-align: center; padding: 40px; color: #6a5048; }
@@ -51,12 +52,12 @@ footer { text-align: center; padding: 40px; color: #6a5048; }
 </div>
 <script>
 const days = [
-  { day: 1, title: "1. Luukku – Antautuminen", content: "Orjasi polvistuu eteesi ja toivottaa Rouvalle rauhallista joulukuun alkua. Tänään alkaa antautuminen kolmannella yhteisellä sessiolla. Rouva on aloittanut hitaasti, mutta tänään Rouva on aloittamassa todellisen koulutuksen ja orjasi kantaa mukanaan suuren arsenaalin erilaisia teräksisiä sondeja ja erilaisia teräksisä tulppia Tänään alkaa suuri joulun odotus, joka huipentuu jouluaattoon. Kalenterissa on kuvia, lyhyitä videoita, musiikkia ja lupauksia. Jännittäviä hetkiä kalenterisi parissa Rouva.Orjasi toteuttaa tänään Valtiattaren käskyn mennä lukittuna töihin ja katsot salaa hieman Bdsm -pornoa työpaikalla" },
-  { day: 2, title: "2. Luukku – Köydet", content: "Rouva, toinen askel kohti jouluaattoa. Orjasi peräaukko ja kalu muistavat edelleen Rouvan käsittelyn. Orjasi on kiitollinen eileisestä sessiostasi Rouva, Rouvan ensimmäisen tekemän ehdotuksen ensi vuodelle ehdotus  on nyt kalenterin luukussa 2. Se on sisällä oheisen laulun sanoissa. ja minä antaudun Sinulle poreissa täysin." },
-  { day: 3, title: "3. Luukku – kelmutus", content: "Rouva, kolmas askel kohti jouluaattoa. Tiukasti, kerros kerrokselta. Kalvo puristaa joka hengitystä, joka värähdystä, kunnes iho alkaa hikoilla sen alla ja sinä näet, miten orja pehmenee. Hän ei saa liikkua. Ei saa pyytää. Hän vain kestää, kunnes kalvo alkaa rapista ja sinä päätät, onko se tarpeeksi tiukka… vai pitääkö kääriä vielä yksi kierros.. käytä orjaasi haluamallasi tavalla" },
+  { day: 1, title: "1. Luukku – Antautuminen", content: "Orjasi polvistuu eteesi ja toivottaa Rouvalle rauhallista joulukuun alkua. Tänään alkaa antautuminen kolmannella yhteisellä sessiolla. Rouva on aloittanut hitaasti, mutta tänään Rouva on aloittamassa todellisen koulutuksen ja orjasi kantaa mukanaan suuren arsenaalin erilaisia teräksisiä sondeja ja erilaisia teräksisiä tulppia. Tänään alkaa suuri joulun odotus, joka huipentuu jouluaattoon. Kalenterissa on kuvia, lyhyitä videoita, musiikkia ja lupauksia. Jännittäviä hetkiä kalenterisi parissa Rouva. Orjasi toteuttaa tänään Valtiattaren käskyn mennä lukittuna töihin ja katsot salaa hieman Bdsm-pornoa työpaikalla." },
+  { day: 2, title: "2. Luukku – Köydet", content: "Rouva, toinen askel kohti jouluaattoa. Orjasi peräaukko ja kalu muistavat edelleen Rouvan käsittelyn. Orjasi on kiitollinen eilisestä sessiostasi Rouva. Rouvan ensimmäisen tekemän ehdotuksen ensi vuodelle ehdotus on nyt kalenterin luukussa 2. Se on sisällä oheisen laulun sanoissa. ja minä antaudun Sinulle poreissa täysin." },
+  { day: 3, title: "3. Luukku – Kelmutus", content: "Rouva, kolmas askel kohti jouluaattoa. Tiukasti, kerros kerrokselta. Kalvo puristaa joka hengitystä, joka värähdystä, kunnes iho alkaa hikoilla sen alla ja sinä näet, miten orja pehmenee. Hän ei saa liikkua. Ei saa pyytää. Hän vain kestää, kunnes kalvo alkaa rapista ja sinä päätät, onko se tarpeeksi tiukka… vai pitääkö kääriä vielä yksi kierros. Käytä orjaasi haluamallasi tavalla." },
   { day: 4, title: "4. Luukku – Shibari", content: "Rouva, neljäs askel kohti jouluaattoa. Köysi kiertyy ranteiden ympäri, polvien väliin, rintakehän yli. Jokainen solmu kiristyy hitaasti, kunnes orja ei enää saa kättä irti eikä jalkaa suoraksi. Hän roikkuu tai makaa avoinna, iho punertaa, hengitys tihentyy, ja sinä näet, miten hän antautuu joka kierrokselle. Hän ei saa liikkua. Ei saa pyytää. Hän vain kestää, kunnes köydet ovat tarpeeksi tiukat… tai sinä päätät, että vielä yksi kierros mahtuu." },
-  { day: 5, title: "5. Luukku – Siveysvyö", content: "Rouva, viides askel kohti jouluaattoa. vyö lukkiutuu tiukasti, metallinen rengas puristaa joka liikkeen, joka ajatuksen. Hän ei saa koskettaa, ei saa helpotusta, ei saa edes unelmoida siitä. Sinä pidät avaimen. Hän vain kestää, tunti tunnilta, kunnes kello lyö., jouluaatto lähestyy." },
-  { day: 6, title: "6. Luukku – itsenäisyys", content: "Rouva, kuudes askel kohti jouluaattoa. Mitä parhainta Itsenäisen Suomen itsenäisyyspäivää. Orja ihailee ja palvelee nöyrästi matkalla kohti jouluaattoa." },
+  { day: 5, title: "5. Luukku – Siveysvyö", content: "Rouva, viides askel kohti jouluaattoa. Vyö lukkiutuu tiukasti, metallinen rengas puristaa joka liikkeen, joka ajatuksen. Hän ei saa koskettaa, ei saa helpotusta, ei saa edes unelmoida siitä. Sinä pidät avaimen. Hän vain kestää, tunti tunnilta, kunnes kello lyö. Jouluaatto lähestyy." },
+  { day: 6, title: "6. Luukku – Itsenäisyys", content: "Rouva, kuudes askel kohti jouluaattoa. Mitä parhainta Itsenäisen Suomen itsenäisyyspäivää. Orja ihailee ja palvelee nöyrästi matkalla kohti jouluaattoa." },
   { day: 7, title: "7. Luukku – Nahka", content: "Rouva, seitsemäs askel kohti jouluaattoa. Nahka ja bondage. Orja antautuu Sinun kontrollillesi." },
   { day: 8, title: "8. Luukku – Bondage", content: "Rouva, kahdeksas askel kohti jouluaattoa. Sido orjasi tiukasti. Köydet ja kahleet pitävät minut paikallani Sinulle." },
   { day: 9, title: "9. Luukku – Jalkojen palvonta", content: "Rouva, yhdeksäs askel kohti jouluaattoa. Orja palvoo jalkojasi. Jokainen suudelma vie lähemmäs jouluaattoa." },
@@ -76,6 +77,7 @@ const days = [
   { day: 23, title: "23. Luukku – Odotus", content: "Rouva, kahdeskymmeneskolmas askel kohti jouluaattoa. Huomenna on jouluaatto. Orja on valmis ja odottaa Sinun käskyjäsi." },
   { day: 24, title: "24. Luukku – Jouluaatto", content: "Rouva, jouluaatto. Orjasi antautuu kokonaan Sinulle. Olen Sinun sissy-orjasi, sidottuna, sondattuna ja valmiina. Käskysi on laki. Rauhallista jouluaattoa, Rouva." }
 ];
+
 const calendar = document.getElementById("calendar");
 days.forEach(function(d) {
   const door = document.createElement("div");
@@ -84,11 +86,13 @@ days.forEach(function(d) {
   door.onclick = function() { openDoor(d); };
   calendar.appendChild(door);
 });
+
 function isDoorOpenable(day) {
   const now = new Date();
   const doorDate = new Date(now.getFullYear(), 11, day);
   return now >= doorDate;
 }
+
 function openDoor(d) {
   if (!isDoorOpenable(d.day)) {
     alert("Tämä luukku aukeaa vasta " + d.day + ". joulukuuta.");
@@ -99,17 +103,60 @@ function openDoor(d) {
   document.getElementById("modal").style.display = "flex";
   loadMedia(d.day);
 }
+
 function loadMedia(day) {
   const container = document.getElementById("media-" + day);
   const base = "luukku" + day;
-  container.innerHTML += '<audio controls src="' + base + '.mp3" style="width:100%; margin:0.6rem 0;"></audio>';
-  container.innerHTML += '<video controls src="' + base + '.mp4" style="width:100%; margin:0.6rem 0;" playsinline></video>';
-  fetch(base + ".pdf", { method: "HEAD" }).then(function(r) {
-    if (r.ok) container.innerHTML += '<br><a class="pdf-link" href="' + base + '.pdf" target="_blank">Avaa PDF</a>';
-  }).catch(function() {});
+
+  // Kuva
+  const img = document.createElement("img");
+  img.src = base + ".jpg";
+  img.alt = "Luukku " + day;
+  img.onerror = function() { this.style.display = "none"; };
+  container.appendChild(img);
+
+  // Audio
+  const audio = document.createElement("audio");
+  audio.controls = true;
+  audio.src = base + ".mp3";
+  audio.style.width = "100%";
+  audio.style.margin = "0.6rem 0";
+  audio.onerror = function() { this.style.display = "none"; };
+  container.appendChild(audio);
+
+  // Video
+  const video = document.createElement("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.src = base + ".mp4";
+  video.style.width = "100%";
+  video.style.margin = "0.6rem 0";
+  video.onerror = function() { this.style.display = "none"; };
+  container.appendChild(video);
+
+  // PDF
+  fetch(base + ".pdf", { method: "HEAD" })
+    .then(function(r) {
+      if (r.ok) {
+        const a = document.createElement("a");
+        a.className = "pdf-link";
+        a.href = base + ".pdf";
+        a.target = "_blank";
+        a.textContent = "Avaa PDF";
+        container.appendChild(document.createElement("br"));
+        container.appendChild(a);
+      }
+    })
+    .catch(function() {});
 }
-function closeModal() { document.getElementById("modal").style.display = "none"; }
-window.onclick = function(e) { if (e.target.id === "modal") closeModal(); };
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+
+window.onclick = function(e) {
+  if (e.target.id === "modal") closeModal();
+};
 </script>
 </body>
 </html>
