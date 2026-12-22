@@ -89,10 +89,19 @@ days.forEach(function(d) {
 
 function isDoorOpenable(day) {
   const now = new Date();
+
+  // Varmista että ollaan joulukuussa
+  if (now.getMonth() !== 11) return false;
+
+  // Luukut 23 ja 24 aukeavat jo 22. päivästä lähtien
+  if (day === 23 || day === 24) {
+    return now.getDate() >= 22;
+  }
+
+  // Muille luukuille (jos niitä vielä on) normaali sääntö
   const doorDate = new Date(now.getFullYear(), 11, day);
   return now >= doorDate;
 }
-
 function openDoor(d) {
   if (!isDoorOpenable(d.day)) {
     alert("Tämä luukku aukeaa vasta " + d.day + ". joulukuuta.");
